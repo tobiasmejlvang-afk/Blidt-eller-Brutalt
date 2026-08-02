@@ -1,0 +1,10 @@
+{
+  "name":"Blidt eller Brutalt?",
+  "short_name":"B eller B",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#09070d",
+  "theme_color":"#ff2b78",
+  "description":"En blank, tilpasningsbar brætspilsmotor for voksne.",
+  "icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

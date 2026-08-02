@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0710" />
+  <title>Blidt eller Brutalt?</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-view="home" aria-label="Forside">
+        <span class="brand-mark">♠</span>
+        <span><strong>Blidt</strong><small>eller Brutalt?</small></span>
+      </button>
+      <nav class="topnav" aria-label="Hovedmenu">
+        <button data-view="game">Spil</button>
+        <button data-view="studio">Idé-rum</button>
+        <button data-view="library">Bibliotek</button>
+        <button data-view="settings">Indstillinger</button>
+      </nav>
+      <button id="fullscreenBtn" class="icon-btn" title="Fuld skærm">⛶</button>
+    </header>
+
+    <main id="view"></main>
+
+    <div id="modalRoot" class="modal-root" aria-live="polite"></div>
+    <div id="toast" class="toast"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
